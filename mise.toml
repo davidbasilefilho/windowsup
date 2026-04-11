@@ -16,6 +16,10 @@ run = "bun --watch src/index.ts"
 
 [tasks.build]
 description = "Build the project"
+run = "bun src/build.ts"
+
+[tasks."build:all"]
+description = "Build the project for all targets"
 run = "bun src/build.ts --target all"
 
 [tasks."build:windows-amd64"]

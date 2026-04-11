@@ -25,15 +25,9 @@ Always use a `turborepo` monorepo. Adopt modern, high-performance tools by defau
 
 ### JavaScript & TypeScript Ecosystem
 
-- **Language & Paradigm**: TypeScript exclusively; prefer objects, functions, and composition over OOP.
-- **Runtime & Execution**: Use `bun` and `bun x --bun`. Use Bun Shell (`$`) instead of Node.js child processes.
-- **Frameworks & Logic**: Use `tanstack start` (full-stack) and `effect-ts` (side-effects/concurrency/error handling).
-- **Backend & State**: Use `convex` (backend/sync) and `tanstack store` (local state).
-- **Tooling**: Use `bun test` (testing) and `biome` (lint/format).
-
-### Python
-
-- **Package Management**: Use `uv`.
+- **Language & Paradigm**: TypeScript exclusively; prefer objects, functions, and composition over OOP. Ensure type safety at all times.
+- **Runtime & Execution**: Use `bun` and `bunx --bun`. Use Bun Shell (`$`) instead of Node.js child processes.
+- **Tooling**: Use `bun test` (testing).
 
 ### Environment & Tasks
 

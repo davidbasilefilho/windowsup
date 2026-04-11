@@ -7,6 +7,7 @@
     "start": "mise run start",
     "dev": "mise run dev",
     "build": "mise run build",
+    "build:all": "mise run build:all",
     "fmt": "oxfmt --write",
     "lint": "oxlint --fix --fix-suggestions",
     "check": "bun run --parallel fmt lint",
