@@ -1,0 +1,29 @@
+[tools]
+bun = "latest"
+node = "latest"
+npm = "latest"
+"npm:oxfmt" = "latest"
+"npm:oxlint" = "latest"
+"npm:oxlint-tsgolint" = "latest"
+
+[tasks.start]
+description = "Start the project"
+run = "bun src/index.ts"
+
+[tasks.dev]
+description = "Start the project with hot reloading"
+run = "bun --watch src/index.ts"
+
+[tasks.build]
+description = "Build the project"
+run = "bun src/build.ts --target all"
+
+[tasks."build:windows-amd64"]
+description = "Build the project for Windows x64"
+run = "bun src/build.ts --target windows-amd64"
+
+[settings.npm]
+package_manager = "bun"
+
+[env]
+_.path = "{{config_root}}/.mise/bin"

@@ -1,0 +1,26 @@
+{
+  "name": "windowsup",
+  "private": true,
+  "type": "module",
+  "module": "src/index.ts",
+  "scripts": {
+    "start": "mise run start",
+    "dev": "mise run dev",
+    "build": "mise run build",
+    "fmt": "oxfmt --write",
+    "lint": "oxlint --fix --fix-suggestions",
+    "check": "bun run --parallel fmt lint",
+    "ruler:apply": "ruler apply",
+    "ruler:revert": "ruler revert"
+  },
+  "devDependencies": {
+    "@intellectronica/ruler": "^0.3.38",
+    "@types/bun": "^1.3.12",
+    "oxfmt": "^0.44.0",
+    "oxlint": "^1.59.0",
+    "oxlint-tsgolint": "^0.20.0"
+  },
+  "peerDependencies": {
+    "typescript": "^6.0.2"
+  }
+}

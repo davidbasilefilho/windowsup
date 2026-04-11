@@ -137,3 +137,27 @@ dist
 # Vite logs files
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
+
+
+# START Ruler Generated Files
+/.agent/rules/ruler.md
+/.agent/rules/ruler.md.bak
+/.agent/skills
+/.claude/skills
+/.gemini/settings.json
+/.gemini/settings.json.bak
+/.gemini/skills
+/.mcp.json
+/.mcp.json.bak
+/.opencode/skills
+/.vscode/mcp.json
+/.vscode/mcp.json.bak
+/.zed/settings.json
+/.zed/settings.json.bak
+/AGENTS.md
+/AGENTS.md.bak
+/CLAUDE.md
+/CLAUDE.md.bak
+/opencode.json
+/opencode.json.bak
+# END Ruler Generated Files
